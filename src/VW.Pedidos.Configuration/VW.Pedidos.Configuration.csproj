@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+	<PackageReference Include="FluentValidation" Version="11.9.2" />
+	<PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.9.2" />
+	<PackageReference Include="MediatR" Version="12.4.1" />
+	<PackageReference Include="Microsoft.Data.SqlClient" Version="6.0.1" />
+	<PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="9.0.3" />
+	<PackageReference Include="Serilog.AspNetCore" Version="9.0.0" />
+	<PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
+	<PackageReference Include="Swashbuckle.AspNetCore" Version="6.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<ProjectReference Include="..\VW.Pedidos.CommandStore\VW.Pedidos.CommandStore.csproj" />
+	<ProjectReference Include="..\VW.Pedidos.Command\VW.Pedidos.Command.csproj" />
+	<ProjectReference Include="..\VW.Pedidos.Contract\VW.Pedidos.Contract.csproj" />
+	<ProjectReference Include="..\VW.Pedidos.Core\VW.Pedidos.Core.csproj" />
+	<ProjectReference Include="..\VW.Pedidos.QueryStore\VW.Pedidos.QueryStore.csproj" />
+	<ProjectReference Include="..\VW.Pedidos.Query\VW.Pedidos.Query.csproj" />
+  </ItemGroup>
+
+</Project>

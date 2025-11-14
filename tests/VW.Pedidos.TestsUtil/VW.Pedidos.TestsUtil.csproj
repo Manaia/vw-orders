@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+	<PackageReference Include="Bogus" Version="35.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<InternalsVisibleTo Include="VW.Pedidos.UnitTests" />
+	<InternalsVisibleTo Include="DynamicProxyGenAssembly2" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<ProjectReference Include="..\..\src\VW.Pedidos.CommandStore\VW.Pedidos.CommandStore.csproj" />
+	<ProjectReference Include="..\..\src\VW.Pedidos.Contract\VW.Pedidos.Contract.csproj" />
+	<ProjectReference Include="..\..\src\VW.Pedidos.Core\VW.Pedidos.Core.csproj" />
+	<ProjectReference Include="..\..\src\VW.Pedidos.QueryStore\VW.Pedidos.QueryStore.csproj" />
+  </ItemGroup>
+
+</Project>
